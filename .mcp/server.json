@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tanbopiao/omega-decision",
+  "title": "欧米伽决策 终局裁断",
+  "description": "Decision MCP: weighted multi-option adjudication with immutable audit trail. Pure stdlib.",
+  "version": "0.1.0",
+  "websiteUrl": "https://github.com/tanbopiao/omega-decision",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "omega-decision",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/tanbopiao/omega-decision",
+    "source": "github"
+  }
+}

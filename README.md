@@ -1,6 +1,37 @@
+<!-- mcp-name: io.github.tanbopiao/omega-decision -->
 # 欧米伽决策 · 终局裁断 · omega-decision
 
 > 铭文：众案归一，裁断有痕
+
+## English
+
+**omega-decision** is a lightweight MCP (Model Context Protocol) server from the Daotong tool family. 多案并陈各带权重依据，按权重与约束裁断，终局留痕不可改。 Pure Python standard library, zero dependencies, stdio transport.
+
+### Install
+
+```bash
+pip install omega-decision
+```
+
+### Run as MCP server (stdio)
+
+```bash
+omega-decision-mcp
+```
+
+### Use as a library
+
+```python
+from omega_decision.core import propose, weigh, verdict
+```
+
+### Tools
+
+| Tool | Input | Output |
+| --- | --- | --- |
+| `propose` | option, weight basis | case entry |
+| `weigh` | constraints | ordered options |
+| `verdict` | — | final ruling, traceable |
 
 ## 逻辑本体
 

@@ -1,9 +1,36 @@
-[project]
-name = "omega_decision"
-version = "0.1.0"
-description = "欧米伽决策 · 终局裁断（众案归一，裁断有痕）"
-requires-python = ">=3.9"
-
 [build-system]
-requires = ["setuptools"]
+requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
+
+[project]
+name = "omega-decision"
+version = "0.1.0"
+description = "Decision MCP: weighted multi-option adjudication with immutable audit trail. Pure stdlib."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "元极恒一 (tanbopiao)" }]
+keywords = ["mcp", "yuanshu", "daotong", "stdlib"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries",
+]
+
+[project.urls]
+Homepage = "https://github.com/tanbopiao/omega-decision"
+Repository = "https://github.com/tanbopiao/omega-decision"
+
+[project.scripts]
+omega-decision-mcp = "omega_decision.mcp:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["omega_decision"]
